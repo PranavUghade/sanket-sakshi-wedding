@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+  />
+  <title>Sanket &amp; Sakshi — Wedding Invitation</title>
+  <link rel="icon" type="image/png" href="assets/images/cover/monogram-logo.png" />
+  <meta
+    name="description"
+    content="You are cordially invited to the wedding of Sanket &amp; Sakshi! Check out the full details here"
+  />
+
+  <!-- Open Graph & Twitter Card Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sanket &amp; Sakshi — Wedding Invitation" />
+  <meta
+    property="og:description"
+    content="You are cordially invited to the wedding of Sanket &amp; Sakshi! Check out the full details here"
+  />
+  <meta property="og:image" content="assets/images/closing/couple-banner.jpg" />
+  <meta property="og:url" content="" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sanket &amp; Sakshi — Wedding Invitation" />
+  <meta
+    name="twitter:description"
+    content="You are cordially invited to the wedding of Sanket &amp; Sakshi! Check out the full details here"
+  />
+  <meta name="twitter:image" content="assets/images/closing/couple-banner.jpg" />
+
+  <!-- Google Fonts: Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="cover-active">
+  <!-- Background Music -->
+  <audio id="bg-music" src="assets/audio/bg-music.mp3" loop preload="auto"></audio>
+
+  <!-- Mute / Unmute Toggle Button (visible after entering Main Page) -->
+  <button
+    id="audio-toggle"
+    class="audio-toggle"
+    type="button"
+    aria-label="Mute background music"
+    aria-pressed="false"
+    hidden
+  >
+    <svg class="audio-icon audio-icon--unmuted" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </svg>
+    <svg class="audio-icon audio-icon--muted" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M11 5L6 9H2v6h4l5 4V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="22" y1="9" x2="16" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      <line x1="16" y1="9" x2="22" y2="15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </svg>
+  </button>
+
+  <!-- SECTION 1: COVER PAGE OVERLAY -->
+  <section id="cover-overlay" class="cover-overlay" aria-label="Wedding Invitation Cover">
+    <canvas id="cover-sparkles" class="cover-sparkles" aria-hidden="true"></canvas>
+
+    <div class="cover-content">
+      <p class="cover-invocation" lang="mr">॥ नमो बुद्धाय ॥</p>
+
+      <div class="cover-art-frame">
+        <img
+          src="assets/images/cover/buddha-bodhi-tree.png"
+          alt="Lord Buddha meditating beneath the Bodhi tree"
+          class="cover-art-image"
+        />
+      </div>
+
+      <button
+        id="cover-tap-logo"
+        class="cover-tap-logo"
+        type="button"
+        aria-label="Tap to open wedding invitation"
+      >
+        <img
+          src="assets/images/cover/monogram-logo.png"
+          alt="Sanket and Sakshi Monogram"
+          class="cover-logo-image"
+        />
+        <span class="cover-tap-text">Tap to open</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- MAIN PAGE -->
+  <main id="main-page" class="main-page" aria-hidden="true">
+    <!-- SECTION 2 & 3 UNIFIED DOORWAY TRANSITION STAGE -->
+    <div id="temple-invitation-flow" class="temple-invitation-flow">
+      <div class="temple-invitation-stage">
+        <!-- SECTION 2: TEMPLE SECTION (HERO) -->
+        <section id="temple-section" class="temple-section" aria-label="Mahaboddhi Temple Hero">
+          <video
+            id="temple-bg-video"
+            class="temple-bg-video"
+            src="assets/video/clouds1.mp4"
+            loop
+            muted
+            playsinline
+            preload="auto"
+            aria-hidden="true"
+          ></video>
+
+          <div class="temple-sky-tint" aria-hidden="true"></div>
+
+          <div id="temple-couple-names" class="temple-couple-names">
+            <h1 class="couple-names-heading">Sanket &amp; Sakshi</h1>
+          </div>
+
+          <div class="temple-image-wrapper">
+            <img
+              id="temple-image"
+              class="temple-image"
+              src="assets/images/temple/mahabodhi-temple.png"
+              alt="Mahaboddhi Temple"
+              decoding="async"
+            />
+          </div>
+        </section>
+
+        <!-- SECTION 3: INVITATION SECTION -->
+        <section id="invitation-section" class="invitation-section" aria-label="Wedding Invitation">
+          <div id="invitation-stack" class="invitation-stack">
+            <div id="invitation-foot-layer" class="invitation-foot-layer" aria-hidden="true">
+              <img
+                id="invitation-foot-image"
+                src="assets/images/invitation/foot-in-temple.jpg"
+                alt="Mangal Parinay — Stepping into the temple"
+                class="invitation-foot-image"
+                decoding="async"
+              />
+            </div>
+
+            <article id="invitation-card" class="invitation-card" aria-label="Formal Wedding Invitation Card">
+              <div class="invitation-card-inner">
+                <p class="inv-header" lang="mr">|| भवतु सब्ब मंगलम् ||</p>
+
+                <p class="inv-opening">
+                  With the blessings of Lord Buddha, Bodhisattva Dr. Babasaheb Ambedkar, and our elders, we cordially invite you to celebrate the joyous union of our children
+                </p>
+
+                <div class="inv-person">
+                  <h2 class="inv-name">Sanket Siddharth Kharchane</h2>
+                  <p class="inv-parents">(Son of Ranjana &amp; Siddharth Janardan Kharchane)</p>
+                </div>
+
+                <div class="inv-weds-divider" aria-label="weds">
+                  <svg class="inv-flourish inv-flourish--left" viewBox="0 0 80 18" aria-hidden="true">
+                    <path d="M2 9 C18 9, 24 2, 38 6 C46 8, 52 13, 62 9 C68 6, 74 9, 78 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                    <circle cx="4" cy="9" r="1.8" fill="currentColor" />
+                    <path d="M56 9 C59 4, 64 4, 66 9 C64 14, 59 14, 56 9 Z" fill="currentColor" opacity="0.7" />
+                  </svg>
+                  <span class="inv-weds-text">weds</span>
+                  <svg class="inv-flourish inv-flourish--right" viewBox="0 0 80 18" aria-hidden="true">
+                    <path d="M78 9 C62 9, 56 2, 42 6 C34 8, 28 13, 18 9 C12 6, 6 9, 2 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                    <circle cx="76" cy="9" r="1.8" fill="currentColor" />
+                    <path d="M24 9 C21 4, 16 4, 14 9 C16 14, 21 14, 24 9 Z" fill="currentColor" opacity="0.7" />
+                  </svg>
+                </div>
+
+                <div class="inv-person">
+                  <h2 class="inv-name">Sakshi Manoj Shinde</h2>
+                  <p class="inv-parents">(Daughter of Mansi &amp; Manoj Balaram Shinde)</p>
+                </div>
+
+                <p class="inv-closing">
+                  Together with our families, we request the honor of your presence and blessings as they embark on this sacred journey of love, tradition, and togetherness.
+                </p>
+
+                <p class="inv-join">Kindly join us to grace the celebrations.</p>
+
+                <footer class="inv-footer">
+                  <p class="inv-regards">Warm Regards &amp; Welcoming Family</p>
+                  <p class="inv-families">Kharchane &amp; Shinde Families</p>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- SECTION 4: COUNTDOWN SECTION -->
+    <section id="countdown-section" class="countdown-section" aria-label="Save the Date and Countdown">
+      <canvas id="scratch-particles" class="scratch-particles" aria-hidden="true"></canvas>
+      <div class="countdown-container">
+        <p id="scratch-prompt" class="scratch-prompt">Unveil the Moment</p>
+
+        <div id="scratch-card-frame" class="scratch-card-frame">
+          <div class="scratch-reveal-content" aria-live="polite">
+            <span class="scratch-reveal-subtitle">Save the Date</span>
+            <span class="scratch-reveal-date">27th Dec 2026</span>
+          </div>
+          <canvas
+            id="scratch-canvas"
+            class="scratch-canvas"
+            aria-label="Golden scratch card. Drag or swipe to reveal the wedding date."
+          ></canvas>
+        </div>
+
+        <div id="countdown-reveal-wrap" class="countdown-reveal-wrap" aria-hidden="true">
+          <div class="countdown-reveal-inner">
+            <div class="countdown-timer" role="timer" aria-label="Countdown to Sanket and Sakshi's Wedding">
+              <div class="countdown-unit">
+                <span id="cd-days" class="countdown-value">00</span>
+                <span class="countdown-label">Days</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-hours" class="countdown-value">00</span>
+                <span class="countdown-label">Hours</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-minutes" class="countdown-value">00</span>
+                <span class="countdown-label">Minutes</span>
+              </div>
+              <div class="countdown-unit">
+                <span id="cd-seconds" class="countdown-value">00</span>
+                <span class="countdown-label">Seconds</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EVENTS SECTION -->
+    <section id="events-section" class="events-section" aria-label="Wedding Events">
+      <div class="events-container">
+        <header class="events-header">
+          <h2 class="events-heading">Wedding Celebrations</h2>
+        </header>
+
+        <div class="events-grid">
+          <!-- Card 1: Haldi (dynamically updated by Bride Side / Groom Side popup) -->
+          <article id="event-card-haldi" class="event-card">
+            <div class="event-image-wrap">
+              <img
+                id="haldi-image"
+                class="event-image"
+                src="assets/images/events/haldi-groom.jpg"
+                alt="Haldi Ceremony"
+                loading="lazy"
+              />
+            </div>
+            <div class="event-body">
+              <h3 class="event-title">Haldi</h3>
+              <p class="event-datetime">
+                <span id="haldi-date">25th Dec 2026</span> &bull; <span id="haldi-time">6:30 PM</span>
+              </p>
+              <p id="haldi-venue" class="event-venue">
+                Planet Highlands, near Matoshri Nagar, Neral (East)
+              </p>
+              <a
+                id="haldi-map-link"
+                class="event-location-btn"
+                href="https://www.google.com/maps/place/Planet+Highland/@19.021802,73.3212825,671m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3be7f131dc0d8845:0x306bd81fd701b319!8m2!3d19.021802!4d73.3238574!16s%2Fg%2F11hzjxvtvr?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="location-pin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+                </svg>
+                <span>Location</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Wedding -->
+          <article id="event-card-wedding" class="event-card">
+            <div class="event-image-wrap">
+              <img
+                class="event-image"
+                src="assets/images/events/wedding.jpg"
+                alt="Wedding Ceremony"
+                loading="lazy"
+              />
+            </div>
+            <div class="event-body">
+              <h3 class="event-title">Wedding</h3>
+              <p class="event-datetime">27th Dec 2026 &bull; 5:30 PM onwards</p>
+              <p class="event-venue">
+                Royal Garden Lawns, Tehsildar Office, Plot No. 526, Besides Neel Riddhi Emerald, Sai Nagar Road, near New Panvel, Navi Mumbai, Maharashtra 410206
+              </p>
+              <a
+                class="event-location-btn"
+                href="https://www.google.com/maps/place/ROYAL+GARDEN+LAWNS+%26+BANQUET,+PANVEL/@18.9939647,73.1051761,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7e9133684f147:0x25ca573cd50282cf!8m2!3d18.9939647!4d73.1051761!16s%2Fg%2F11sbsdzxdl?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="location-pin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+                </svg>
+                <span>Location</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Reception -->
+          <article id="event-card-reception" class="event-card">
+            <div class="event-image-wrap">
+              <img
+                class="event-image"
+                src="assets/images/events/reception.jpg"
+                alt="Reception Celebration"
+                loading="lazy"
+              />
+            </div>
+            <div class="event-body">
+              <h3 class="event-title">Reception</h3>
+              <p class="event-datetime">27th Dec 2026 &bull; 7:00 PM onwards</p>
+              <p class="event-venue">
+                Royal Garden Lawns, Tehsildar Office, Plot No. 526, Besides Neel Riddhi Emerald, Sai Nagar Road, near New Panvel, Navi Mumbai, Maharashtra 410206
+              </p>
+              <a
+                class="event-location-btn"
+                href="https://www.google.com/maps/place/ROYAL+GARDEN+LAWNS+%26+BANQUET,+PANVEL/@18.9939647,73.1051761,17z/data=!3m1!4b1!4m6!3m5!1s0x3be7e9133684f147:0x25ca573cd50282cf!8m2!3d18.9939647!4d73.1051761!16s%2Fg%2F11sbsdzxdl?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="location-pin-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor" />
+                </svg>
+                <span>Location</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIDE SELECTION POPUP (Triggered when entering Events Section) -->
+    <div
+      id="side-popup"
+      class="side-popup"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="side-popup-title"
+      aria-hidden="true"
+    >
+      <div class="side-popup-card">
+        <h3 id="side-popup-title" class="side-popup-title">Which side are you joining from?</h3>
+        <p class="side-popup-subtitle">Please choose your side to view the Haldi celebration details</p>
+        <div class="side-popup-actions">
+          <button type="button" class="side-option-btn" data-side="bride">Bride Side</button>
+          <button type="button" class="side-option-btn" data-side="groom">Groom Side</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 6: PHOTOS SECTION -->
+    <section id="photos-section" class="photos-section" aria-label="Couple Photos Gallery">
+      <header class="photos-header">
+        <h2 class="photos-heading">Our Moments</h2>
+      </header>
+
+      <div id="clothesline-viewport" class="clothesline-viewport" aria-roledescription="carousel" aria-label="Swipeable couple photos">
+        <img
+          src="assets/images/photos/rope.png"
+          alt=""
+          class="clothesline-rope"
+          aria-hidden="true"
+          draggable="false"
+        />
+
+        <div id="clothesline-track" class="clothesline-track">
+          <div class="hanging-photo-item" data-index="0">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-1.jpg" alt="Sanket and Sakshi photo 1" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+
+          <div class="hanging-photo-item" data-index="1">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-2.jpg" alt="Sanket and Sakshi photo 2" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+
+          <div class="hanging-photo-item" data-index="2">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-3.jpg" alt="Sanket and Sakshi photo 3" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+
+          <div class="hanging-photo-item" data-index="3">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-4.jpg" alt="Sanket and Sakshi photo 4" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+
+          <div class="hanging-photo-item" data-index="4">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-5.jpg" alt="Sanket and Sakshi photo 5" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+
+          <div class="hanging-photo-item" data-index="5">
+            <img src="assets/images/photos/wooden-clip.png" alt="" class="hanging-clip" aria-hidden="true" draggable="false" />
+            <div class="hanging-card">
+              <img src="assets/images/photos/photo-6.jpg" alt="Sanket and Sakshi photo 6" class="hanging-photo" draggable="false" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tata Sierra driving continuously forward on scrolling road -->
+      <div id="car-road-stage" class="car-road-stage" aria-hidden="true">
+        <div class="road-viewport">
+          <div id="road-track" class="road-track"></div>
+        </div>
+        <canvas id="car-dust-canvas" class="car-dust-canvas"></canvas>
+        <div id="sierra-car-wrap" class="sierra-car-wrap">
+          <img
+            id="sierra-car-img"
+            src="assets/images/photos/tata-sierra.png"
+            alt=""
+            class="sierra-car-img"
+            draggable="false"
+            decoding="async"
+          />
+          <img
+            id="car-wheel-rear"
+            src="assets/images/photos/tyre.png"
+            alt=""
+            class="car-wheel car-wheel--rear"
+            draggable="false"
+            decoding="async"
+          />
+          <img
+            id="car-wheel-front"
+            src="assets/images/photos/tyre.png"
+            alt=""
+            class="car-wheel car-wheel--front"
+            draggable="false"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: BLESSING WALL & GOOGLE SHEETS INTEGRATION -->
+    <section id="blessings-section" class="blessings-section" aria-label="Blessing Wall">
+      <div class="blessings-container">
+        <header class="blessings-header">
+          <h2 class="blessings-heading">Blessing Wall</h2>
+        </header>
+
+        <!-- Approved blessings appear ABOVE the prompt & Give Blessing button -->
+        <div id="blessings-list" class="blessings-list" aria-live="polite" hidden></div>
+
+        <div class="blessings-action-wrap">
+          <p class="blessings-cta-text">Share your wishes for the couple</p>
+          <button
+            id="give-blessing-btn"
+            class="give-blessing-btn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="blessing-form"
+          >
+            Give Blessing
+          </button>
+        </div>
+
+        <form id="blessing-form" class="blessing-form" hidden novalidate>
+          <div class="blessing-field">
+            <label for="blessing-name" class="blessing-label">Name</label>
+            <input
+              id="blessing-name"
+              name="name"
+              type="text"
+              class="blessing-input"
+              maxlength="80"
+              placeholder="Your name"
+              required
+            />
+          </div>
+
+          <div class="blessing-field">
+            <label for="blessing-relation" class="blessing-label">Relation</label>
+            <select id="blessing-relation" name="relation" class="blessing-select" required>
+              <option value="" disabled selected>Select relation</option>
+              <option value="Family">Family</option>
+              <option value="Friend">Friend</option>
+              <option value="Relative">Relative</option>
+            </select>
+          </div>
+
+          <div class="blessing-field">
+            <div class="blessing-label-row">
+              <label for="blessing-text" class="blessing-label">Blessing</label>
+              <span id="blessing-char-count" class="blessing-char-count">300 characters remaining</span>
+            </div>
+            <textarea
+              id="blessing-text"
+              name="blessing"
+              class="blessing-textarea"
+              rows="4"
+              maxlength="300"
+              placeholder="Write your wishes for Sanket &amp; Sakshi..."
+              required
+            ></textarea>
+          </div>
+
+          <p id="blessing-form-feedback" class="blessing-form-feedback" role="status" aria-live="polite"></p>
+
+          <button id="blessing-send-btn" class="blessing-send-btn" type="submit">Send</button>
+        </form>
+
+        <p id="blessing-wall-status" class="blessing-wall-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- SECTION 9: THANK YOU, CONTACT & SHARE SECTION -->
+    <section id="closing-section" class="closing-section" aria-label="Thank You, Contact and Share">
+      <div class="closing-container">
+        <div class="closing-banner-frame">
+          <img
+            src="assets/images/closing/couple-banner.jpg"
+            alt="Sanket and Sakshi celebrating with sparklers"
+            class="closing-banner-image"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <p class="closing-thankyou">
+          We look forward to celebrating this special day with you!
+        </p>
+
+        <p class="closing-contact-label">Contact for more details about the website</p>
+
+        <div class="closing-actions" role="group" aria-label="Contact and share links">
+          <!-- WhatsApp -->
+          <a
+            class="closing-action-btn"
+            href="https://wa.me/917517412570?text=Hi%21%20I%20saw%20the%20wedding%20invitation%20website%20you%20designed%20and%20would%20love%20to%20get%20one%20made%20for%20my%20upcoming%20event."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contact on WhatsApp"
+            title="WhatsApp"
+          >
+            <svg class="closing-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.23-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.89 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"
+                fill="currentColor"
+              />
+            </svg>
+          </a>
+
+          <!-- Instagram -->
+          <a
+            class="closing-action-btn"
+            href="https://www.instagram.com/mr_pranav__15/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contact on Instagram"
+            title="Instagram"
+          >
+            <svg class="closing-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+            </svg>
+          </a>
+
+          <!-- Share Website Link -->
+          <button
+            id="share-site-btn"
+            class="closing-action-btn"
+            type="button"
+            aria-label="Share wedding invitation website"
+            title="Share Link"
+          >
+            <svg class="closing-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+            </svg>
+          </button>
+
+          <!-- Copy Link -->
+          <button
+            id="copy-link-btn"
+            class="closing-action-btn"
+            type="button"
+            aria-label="Copy website link"
+            title="Copy Link"
+          >
+            <svg class="closing-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="share-copy-status" class="share-copy-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"
+    integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"
+    integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
