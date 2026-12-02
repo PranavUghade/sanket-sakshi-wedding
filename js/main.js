@@ -1631,7 +1631,7 @@ function initClosingSection() {
   const ogUrlMeta = document.querySelector('meta[property="og:url"]');
   if (ogUrlMeta) ogUrlMeta.setAttribute('content', currentUrl);
 
-  const absBannerUrl = new URL('assets/images/closing/couple-banner.jpg', currentUrl).href;
+  const absBannerUrl = new URL('assets/images/closing/og-banner.jpg', currentUrl).href;
   const ogImgMeta = document.querySelector('meta[property="og:image"]');
   const twImgMeta = document.querySelector('meta[name="twitter:image"]');
   if (ogImgMeta) ogImgMeta.setAttribute('content', absBannerUrl);
